@@ -37,4 +37,4 @@ Abrir la URL indicada por Vite (normalmente http://localhost:5173).
 Frontend: servicio estático compatible con Vite (por ejemplo, Vercel o Netlify). Backend: servicio Node.js (por ejemplo, Render). Configurar `VITE_API_URL` con la URL pública del backend y `PORT` en el proveedor. Para producción se requiere autenticación real, autorización por roles, HTTPS, secretos en variables de entorno, copias de seguridad, validación adicional, monitoreo y revisión de privacidad.
 
 ## Seguridad y límites
-La autenticación y los roles se describen en el diseño de la Actividad 2, pero esta versión académica no implementa autenticación real. La API de demostración no debe exponerse con datos reales. La base de datos contiene registros ficticios de ejemplo.
+La autenticación y los roles se describen en el diseño de la Actividad 2, pero esta versión académica no implementa autenticación real
